@@ -36,7 +36,7 @@ jobs:
           fetch-depth: 0 # branches, to check where the tag points
 
       # No caches in release builds
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
           package-manager-cache: false
@@ -50,7 +50,7 @@ jobs:
         run: bash .github/scripts/check-release.sh
 
       # pnpm only, using the Node.js above
-      - uses: pnpm/setup@a0881977cd8ea73b1ed212236c99ca10dcc80cf4 # v3.1.1
+      - uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
         with:
           cache: false
           require-lockfile: true
@@ -94,7 +94,7 @@ jobs:
     steps:
       # Comes with npm 11, which staged publishing needs. No registry-url, so
       # no .npmrc is written.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
           package-manager-cache: false
